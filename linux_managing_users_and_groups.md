@@ -2,14 +2,21 @@
 
 # Linux Users and Groups
 
+This is based around working w/ Ubuntu derivatives, where necessary I'll 
+specify which distro the example applies to.
 
 ## Create a User
 
-### Ubuntu
-
 `sudo adduser USERNAME`
 
-## Granting sudo privileges
+## Adding a supplmental group (i.e. sudo group) to user
+
+| Option | Description        |
+|--------|--------------------|
+| `a`    | append             |
+| `G`    | supplemental group |
+
+`sudo username -aG docker USERNAME`
 
 `sudo usermod -aG sudo USERNAME`
 
