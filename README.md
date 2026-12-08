@@ -10,7 +10,6 @@ For pages that you don't want in git use a `private` folder with a
 - [Django REST Framework](DjangoRestFramework.md)
 - [Django and HTMX](DjangoAndHTMX.md)
 - [Jupyter](Jupyter.md)
-- [Networking](linux_networking.md)
 - [openpyxl](openpyxl.md)
 - [Pandas](Pandas.md)
 - [pip](pip.md)
@@ -64,6 +63,8 @@ For pages that you don't want in git use a `private` folder with a
 - [top](top.md)
 - [vim](vim.md)
 - [Managing Users and Groups](linux_managing_users_and_groups.md)
+- [Networking](linux_networking.md)
+- [FileSystems](linux_filesystems.md)
 
 ## Docker
 - [Docker Overview](Docker_overview.md)
